@@ -9,6 +9,4 @@ Please visit [[our documentation website|https://powsybl.org]] to get started.
 - Migration guides
 
 # Release Guide
-
-- Create a personal GitHub token
-- Release powsybl-math-native
+Read the following [[guide|Release]] to get all the information needed to release this project.
